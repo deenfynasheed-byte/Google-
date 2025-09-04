@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Password reset — Google</title>
+  <style>
+    /* Simple email-safe styles */
+    body {
+      background-color: #f2f4f6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color: #333333;
+      margin: 0;
+      padding: 20px;
+    }
+    .email-wrap {
+      max-width: 600px;
+      margin: 24px auto;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      overflow: hidden;
+      border: 1px solid #e6e9ee;
+    }
+    .header {
+      padding: 20px;
+      text-align: left;
+      border-bottom: 1px solid #f0f2f5;
+    }
+    .brand {
+      display: inline-block;
+      font-weight: 700;
+      font-size: 20px;
+      color: #111827;
+      letter-spacing: 0.4px;
+    }
+    .content {
+      padding: 28px 24px;
+      line-height: 1.55;
+      font-size: 15px;
+    }
+    .button-wrap {
+      text-align: center;
+      margin: 20px 0;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 6px;
+      background-color: #2563eb;
+      color: #ffffff;
+      box-shadow: 0 2px 0 rgba(0,0,0,0.06);
+    }
+    .fallback {
+      background: #f8fafc;
+      border: 1px dashed #e2e8f0;
+      padding: 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      color: #475569;
+      word-break: break-all;
+    }
+    .footer {
+      padding: 20px;
+      font-size: 13px;
+      color: #64748b;
+      border-top: 1px solid #f0f2f5;
+    }
+    .secure-link {
+      display:inline-block;
+      margin-top:8px;
+      font-weight:600;
+      color:#0b68d8;
+      text-decoration:none;
+    }
+    @media (max-width: 420px){
+      .content { padding: 20px; }
+      .header { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="email-wrap" role="article" aria-label="Password reset email from Doogle">
+    <div class="header">
+      <span class="brand">Google</span>
+    </div>
+
+    <div class="content">
+      <p>Hi.</p>
+
+      <p>We received a request to reset your password for your <strong>Google Account</strong>.</p>
+
+      <p>If you made this request, you can reset your password by clicking the button below:</p>
+
+      <div class="button-wrap">
+        <!-- Button links to doogle.com -->
+        <a class="btn" href="http://localhost:8080" target="_blank" rel="noopener noreferrer">Reset Your Password</a>
+      </div>
+
+      <p>This link will expire in 24 hours. For your security, please do not share this link with anyone.</p>
+
+      <p>If you didn't request a password reset, it's possible that someone else is trying to access your account. We recommend reviewing your recent account activity and updating your security settings:</p>
+
+      <p>
+        <a class="secure-link" href="https://Google.com/security" target="_blank" rel="noopener noreferrer">Secure Your Account</a>
+      </p>
+
+      <hr style="border:none;border-top:1px solid #f0f2f5;margin:20px 0" />
+
+      <p class="fallback"><strong>Button not working?</strong><br>
+      If the button above doesn't work, copy and paste the following URL into your browser:<br>
+      <a href="https://google.com" target="_blank" rel="noopener noreferrer">https://google.com</a></p>
+
+      <p>Thanks,<br>
+      The Doogle Accounts Team</p>
+    </div>
+
+    <div class="footer">
+      <div>Security reminder: Google will never ask for your password in an unsolicited message. If you have concerns about your account, go to your account security settings directly.</div>
+      <div style="margin-top:8px;">Google Inc. • 123 Demo St • Anywhere</div>
+    </div>
+  </div>
+</body>
+</html>
